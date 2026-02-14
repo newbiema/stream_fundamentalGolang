@@ -1,44 +1,33 @@
 package main
 
-const nama_Bapak = "Jokwoi"
+import (
+	"fmt"
+)
 
 func main() {
+	for {
+		println("\n")
+		println("Kalkulator v.1")
+		println("Pilih operasi yang ingin dilakukan:")
+		println("1. Penjumlahan")
+		println("2. Pengurangan")
+		println("3. Perkalian")
+		println("4. Pembagian")
 
-	// var nama string = "Evan"
-	// var pesan string = `aku orang bukan orang jawa
-	// aku suka makan bakso jawa`
-	// var umur int = 21
-	// var lulus bool
-
-	// println("Hello, World!")
-	// println("Nama saya ", nama)
-
-	// println("Umur saya ", umur)
-	// println(pesan)
-	// println("Lulus:", lulus)
-
-	// 	nama := "Evan"
-	// 	umur := 21
-	// 	lulus := false
-	// 	pesan := `aku bukan orang jawa
-	// aku suka makan bakso jawa`
-
-	nama, alamat, umur, lulus, pesan := "Evan", "Jl. Merdeka No.1", 21, false, `aku bukan orang jawa
-aku suka makan bakso jawa`
-
-	println("Nama saya ", nama)
-	println(alamat)
-	println("Nama Bapak saya", nama_Bapak)
-	println("Umur saya ", umur)
-	println("Lulus:", lulus)
-	println(pesan)
-
-	print("\n")
-	println("Ini pake fungsi dari file lain:")
-	Conditional()
-	print("\n")
-	operator()
-	print("\n")
-	looping()
+		var pilihan int
+		println("Masukkan pilihan Anda: ")
+		fmt.Scanln(&pilihan)
+		if pilihan == 1 {
+			tambah()
+		} else if pilihan == 2 {
+			kurang()
+		} else if pilihan == 3 {
+			kali()
+		} else if pilihan == 4 {
+			bagi()
+		} else {
+			println("Pilihan tidak valid")
+		}
+	}
 
 }
